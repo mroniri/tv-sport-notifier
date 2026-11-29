@@ -2,21 +2,8 @@
   "alerts": {
     "partial": "2026-11-27"
   },
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "events": [
-    {
-      "away": "Liverpool",
-      "channels": [
-        "Arena sport Premium 1"
-      ],
-      "competition": "Premijer liga",
-      "home": "Everton",
-      "id": "6a4095258d71",
-      "reasons": [
-        "Derbi (Engleska)"
-      ],
-      "start": "2026-11-29T13:00:00+01:00"
-    },
     {
       "away": "Crvena zvezda",
       "channels": [
@@ -24,27 +11,14 @@
       ],
       "competition": "Mozzart Bet Superliga",
       "home": "Novi Pazar",
-      "id": "b8782b7f85d1",
+      "id": "8d3fbfdc431b",
       "reasons": [
         "Međusobni meč: Crvena zvezda / Partizan / Vojvodina"
       ],
-      "start": "2026-11-29T15:30:00+01:00"
-    },
-    {
-      "away": "Manchester City",
-      "channels": [
-        "Arena sport Premium 1"
-      ],
-      "competition": "Premijer liga",
-      "home": "Arsenal",
-      "id": "fe4c0f918361",
-      "reasons": [
-        "Međusobni duel prva 4 (Engleska)"
-      ],
-      "start": "2026-11-29T17:30:00+01:00"
+      "start": "2026-11-30T15:30:00+01:00"
     }
   ],
-  "fetched_at": "2026-11-29T19:27:25.960872+01:00",
+  "fetched_at": "2026-11-30T00:15:07.280683+01:00",
   "notified": {
     "6a4095258d71": "2026-11-29T13:00:00+01:00",
     "b8782b7f85d1": "2026-11-29T15:30:00+01:00",
