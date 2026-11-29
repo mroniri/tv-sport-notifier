@@ -3,8 +3,48 @@
     "partial": "2026-11-27"
   },
   "date": "2026-11-29",
-  "events": [],
-  "fetched_at": "2026-11-29T00:13:20.507358+01:00",
+  "events": [
+    {
+      "away": "Liverpool",
+      "channels": [
+        "Arena sport Premium 1"
+      ],
+      "competition": "Premijer liga",
+      "home": "Everton",
+      "id": "6a4095258d71",
+      "reasons": [
+        "Derbi (Engleska)"
+      ],
+      "start": "2026-11-29T13:00:00+01:00"
+    },
+    {
+      "away": "Crvena zvezda",
+      "channels": [
+        "Arena sport Premium 1"
+      ],
+      "competition": "Mozzart Bet Superliga",
+      "home": "Novi Pazar",
+      "id": "b8782b7f85d1",
+      "reasons": [
+        "Međusobni meč: Crvena zvezda / Partizan / Vojvodina"
+      ],
+      "start": "2026-11-29T15:30:00+01:00"
+    },
+    {
+      "away": "Manchester City",
+      "channels": [
+        "Arena sport Premium 1"
+      ],
+      "competition": "Premijer liga",
+      "home": "Arsenal",
+      "id": "fe4c0f918361",
+      "reasons": [
+        "Međusobni duel prva 4 (Engleska)"
+      ],
+      "start": "2026-11-29T17:30:00+01:00"
+    }
+  ],
+  "fetched_at": "2026-11-29T06:56:31.668716+01:00",
   "notified": {},
   "version": 2
 }
