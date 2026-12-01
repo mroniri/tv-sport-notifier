@@ -3,8 +3,23 @@
     "partial": "2026-11-27"
   },
   "date": "2026-12-01",
-  "events": [],
-  "fetched_at": "2026-12-01T00:39:06.817473+01:00",
+  "events": [
+    {
+      "away": "Crvena zvezda",
+      "channels": [
+        "Arena sport Premium 1",
+        "Arena sport 10"
+      ],
+      "competition": "Mozzart Bet Superliga",
+      "home": "Novi Pazar",
+      "id": "efa00bd2b283",
+      "reasons": [
+        "Međusobni meč: Crvena zvezda / Partizan / Vojvodina"
+      ],
+      "start": "2026-12-01T15:00:00+01:00"
+    }
+  ],
+  "fetched_at": "2026-12-01T07:04:45.361327+01:00",
   "notified": {
     "6a4095258d71": "2026-11-29T13:00:00+01:00",
     "b8782b7f85d1": "2026-11-29T15:30:00+01:00",
