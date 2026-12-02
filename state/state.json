@@ -5,21 +5,20 @@
   "date": "2026-12-02",
   "events": [
     {
-      "away": "Crvena zvezda",
+      "away": "Atletico Madrid",
       "channels": [
-        "Arena sport Premium 1",
-        "Arena sport 10"
+        "Arena sport Premium 1"
       ],
-      "competition": "Mozzart Bet Superliga",
-      "home": "Novi Pazar",
-      "id": "3d15124d611c",
+      "competition": "La Liga",
+      "home": "Barcelona",
+      "id": "0fa1f0726d9f",
       "reasons": [
-        "Međusobni meč: Crvena zvezda / Partizan / Vojvodina"
+        "Međusobni duel prva 4 (Španija)"
       ],
-      "start": "2026-12-02T15:00:00+01:00"
+      "start": "2026-12-02T21:30:00+01:00"
     }
   ],
-  "fetched_at": "2026-12-02T00:26:20.992126+01:00",
+  "fetched_at": "2026-12-02T06:59:01.950058+01:00",
   "notified": {
     "efa00bd2b283": "2026-12-01T15:00:00+01:00"
   },
