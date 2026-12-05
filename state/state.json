@@ -2,9 +2,23 @@
   "alerts": {
     "partial": "2026-11-27"
   },
-  "date": "2026-12-05",
-  "events": [],
-  "fetched_at": "2026-12-05T20:10:53.735703+01:00",
+  "date": "2026-12-06",
+  "events": [
+    {
+      "away": "Celta",
+      "channels": [
+        "Arena sport Premium 3"
+      ],
+      "competition": "La Liga",
+      "home": "Barcelona",
+      "id": "0c0d4ace962e",
+      "reasons": [
+        "Međusobni duel prva 4 (Španija)"
+      ],
+      "start": "2026-12-06T21:00:00+01:00"
+    }
+  ],
+  "fetched_at": "2026-12-06T00:25:24.342961+01:00",
   "notified": {},
   "version": 2
 }
