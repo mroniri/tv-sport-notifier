@@ -5,12 +5,38 @@
   "date": "2026-12-06",
   "events": [
     {
-      "away": "Celta",
+      "away": "Sunderland",
+      "channels": [
+        "Arena sport Premium 1"
+      ],
+      "competition": "Premijer liga",
+      "home": "Newcastle",
+      "id": "69475f86269d",
+      "reasons": [
+        "Derbi (Engleska)"
+      ],
+      "start": "2026-12-06T15:00:00+01:00"
+    },
+    {
+      "away": "Arsenal",
+      "channels": [
+        "Arena sport Premium 1"
+      ],
+      "competition": "Premijer liga",
+      "home": "Tottenham",
+      "id": "b8ddc7f2f0be",
+      "reasons": [
+        "Derbi (Engleska)"
+      ],
+      "start": "2026-12-06T17:30:00+01:00"
+    },
+    {
+      "away": "Betis",
       "channels": [
         "Arena sport Premium 3"
       ],
       "competition": "La Liga",
-      "home": "Barcelona",
+      "home": "Atletico Madrid",
       "id": "0c0d4ace962e",
       "reasons": [
         "Međusobni duel prva 4 (Španija)"
@@ -18,7 +44,7 @@
       "start": "2026-12-06T21:00:00+01:00"
     }
   ],
-  "fetched_at": "2026-12-06T00:25:24.342961+01:00",
+  "fetched_at": "2026-12-06T06:53:29.131845+01:00",
   "notified": {},
   "version": 2
 }
