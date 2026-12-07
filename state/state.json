@@ -2,9 +2,101 @@
   "alerts": {
     "partial": "2026-11-27"
   },
-  "date": "2026-12-07",
-  "events": [],
-  "fetched_at": "2026-12-07T21:44:35.948799+01:00",
+  "date": "2026-12-08",
+  "events": [
+    {
+      "away": "PSV",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga šampiona",
+      "home": "Real Madrid",
+      "id": "e7ad8c6611a6",
+      "reasons": [
+        "Liga šampiona"
+      ],
+      "start": "2026-12-08T21:00:00+01:00"
+    },
+    {
+      "away": "PSV",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga šampiona",
+      "home": "Real Madrid",
+      "id": "a54de3b3fffc",
+      "reasons": [
+        "Liga šampiona"
+      ],
+      "start": "2026-12-08T21:00:00+01:00"
+    },
+    {
+      "away": "PSV",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga šampiona",
+      "home": "Real Madrid",
+      "id": "7db7629b8df1",
+      "reasons": [
+        "Liga šampiona"
+      ],
+      "start": "2026-12-08T21:00:00+01:00"
+    },
+    {
+      "away": "PSV",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga šampiona",
+      "home": "Real Madrid",
+      "id": "c8e224cc1614",
+      "reasons": [
+        "Liga šampiona"
+      ],
+      "start": "2026-12-08T21:00:00+01:00"
+    },
+    {
+      "away": "PSV",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga šampiona",
+      "home": "Real Madrid",
+      "id": "3d51e173c032",
+      "reasons": [
+        "Liga šampiona"
+      ],
+      "start": "2026-12-08T21:00:00+01:00"
+    },
+    {
+      "away": "PSV",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga šampiona",
+      "home": "Real Madrid",
+      "id": "e2baba6be14a",
+      "reasons": [
+        "Liga šampiona"
+      ],
+      "start": "2026-12-08T21:00:00+01:00"
+    },
+    {
+      "away": "PSV",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga šampiona",
+      "home": "Real Madrid",
+      "id": "8d0ea9e89306",
+      "reasons": [
+        "Liga šampiona"
+      ],
+      "start": "2026-12-08T21:00:00+01:00"
+    }
+  ],
+  "fetched_at": "2026-12-08T00:41:15.514428+01:00",
   "notified": {
     "0c0d4ace962e": "2026-12-06T21:00:00+01:00",
     "69475f86269d": "2026-12-06T15:00:00+01:00",
