@@ -2,101 +2,102 @@
   "alerts": {
     "partial": "2026-11-27"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "events": [
     {
-      "away": "Sabah",
+      "away": "Como",
       "channels": [
         "Arena sport Premium 1"
       ],
       "competition": "Liga šampiona",
-      "home": "Villarreal",
-      "id": "2940a6d0d100",
+      "home": "Betis",
+      "id": "8c85b3406119",
       "reasons": [
         "Liga šampiona"
       ],
-      "start": "2026-12-08T18:45:00+01:00"
+      "start": "2026-12-09T18:45:00+01:00"
     },
     {
-      "away": "Feyenoord",
+      "away": "Shakhtar",
       "channels": [
         "Arena sport Premium 2"
       ],
       "competition": "Liga šampiona",
-      "home": "Viking",
-      "id": "32ec9974436d",
+      "home": "Slovan",
+      "id": "a0531f04d5d4",
       "reasons": [
         "Liga šampiona"
       ],
-      "start": "2026-12-08T18:45:00+01:00"
+      "start": "2026-12-09T18:45:00+01:00"
     },
     {
-      "away": "Slavia",
+      "away": "Porto",
       "channels": [
-        "Arena sport 3"
+        "Arena sport Premium 2"
       ],
       "competition": "Liga šampiona",
-      "home": "Bayern",
-      "id": "e7ad8c6611a6",
+      "home": "Liverpool",
+      "id": "6561ac7a143e",
       "reasons": [
         "Liga šampiona"
       ],
-      "start": "2026-12-08T21:00:00+01:00"
+      "start": "2026-12-09T21:00:00+01:00"
     },
     {
-      "away": "Manchester City",
+      "away": "Real Madrid",
       "channels": [
+        "RTS 1",
         "Arena sport Premium 1"
       ],
       "competition": "Liga šampiona",
-      "home": "Barcelona",
-      "id": "a54de3b3fffc",
+      "home": "Arsenal",
+      "id": "e9094750f0c5",
       "reasons": [
         "Liga šampiona"
       ],
-      "start": "2026-12-08T21:00:00+01:00"
+      "start": "2026-12-09T21:00:00+01:00"
     },
     {
-      "away": "PSG",
+      "away": "Inter",
       "channels": [
-        "Arena sport Premium 2"
+        "Arena sport Premium 3"
       ],
       "competition": "Liga šampiona",
-      "home": "Aston Villa",
-      "id": "c8e224cc1614",
+      "home": "Borussia Dortmund",
+      "id": "9f33aedb0ef6",
       "reasons": [
         "Liga šampiona"
       ],
-      "start": "2026-12-08T21:00:00+01:00"
+      "start": "2026-12-09T21:00:00+01:00"
     },
     {
-      "away": "Leipzig",
+      "away": "Fenerbahce",
       "channels": [
         "Arena sport 1"
       ],
       "competition": "Liga šampiona",
-      "home": "Manchester United",
-      "id": "3d51e173c032",
+      "home": "LASK",
+      "id": "48faa45dd879",
       "reasons": [
         "Liga šampiona"
       ],
-      "start": "2026-12-08T21:00:00+01:00"
+      "start": "2026-12-09T21:00:00+01:00"
     },
     {
-      "away": "Galatasaray",
+      "away": "Bodo/Glimt",
       "channels": [
         "Arena sport 2"
       ],
       "competition": "Liga šampiona",
-      "home": "AEK",
-      "id": "8d0ea9e89306",
+      "home": "Lens",
+      "id": "cd24e3b1d23d",
       "reasons": [
         "Liga šampiona"
       ],
-      "start": "2026-12-08T21:00:00+01:00"
+      "start": "2026-12-09T21:00:00+01:00"
     }
   ],
-  "fetched_at": "2026-12-08T20:47:28.218411+01:00",
+  "fetched_at": "2026-12-09T06:22:32.611425+01:00",
   "notified": {
     "2940a6d0d100": "2026-12-08T18:45:00+01:00",
     "32ec9974436d": "2026-12-08T18:45:00+01:00",
