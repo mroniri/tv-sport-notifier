@@ -3,8 +3,100 @@
     "partial": "2026-11-27"
   },
   "date": "2026-12-10",
-  "events": [],
-  "fetched_at": "2026-12-10T00:02:39.444565+01:00",
+  "events": [
+    {
+      "away": "Dinamo",
+      "channels": [
+        "Arena sport 7"
+      ],
+      "competition": "Liga Evrope",
+      "home": "Rennes",
+      "id": "691faab0dee3",
+      "reasons": [
+        "Liga Evrope"
+      ],
+      "start": "2026-12-10T18:45:00+01:00"
+    },
+    {
+      "away": "Olympiacos",
+      "channels": [
+        "Arena sport 5"
+      ],
+      "competition": "Liga Evrope",
+      "home": "Celje",
+      "id": "ffbccd25f033",
+      "reasons": [
+        "Liga Evrope"
+      ],
+      "start": "2026-12-10T18:45:00+01:00"
+    },
+    {
+      "away": "Juventus",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga Evrope",
+      "home": "Hapoel Beer-Sheva",
+      "id": "7bc595fd3a1b",
+      "reasons": [
+        "Liga Evrope"
+      ],
+      "start": "2026-12-10T18:45:00+01:00"
+    },
+    {
+      "away": "Besiktas",
+      "channels": [
+        "Arena sport 1x2"
+      ],
+      "competition": "Liga Evrope",
+      "home": "Bayer Leverkusen",
+      "id": "4dc1085c8ee7",
+      "reasons": [
+        "Liga Evrope"
+      ],
+      "start": "2026-12-10T21:00:00+01:00"
+    },
+    {
+      "away": "OFI",
+      "channels": [
+        "Arena sport 3"
+      ],
+      "competition": "Liga Evrope",
+      "home": "Benfica",
+      "id": "309f84db6cfe",
+      "reasons": [
+        "Liga Evrope"
+      ],
+      "start": "2026-12-10T21:00:00+01:00"
+    },
+    {
+      "away": "Union SG",
+      "channels": [
+        "Arena sport 5"
+      ],
+      "competition": "Liga Evrope",
+      "home": "Lyon",
+      "id": "e49b108aab91",
+      "reasons": [
+        "Liga Evrope"
+      ],
+      "start": "2026-12-10T21:00:00+01:00"
+    },
+    {
+      "away": "Viktoria Plzen",
+      "channels": [
+        "Arena sport 4"
+      ],
+      "competition": "Liga Evrope",
+      "home": "Bournemouth",
+      "id": "76a584067914",
+      "reasons": [
+        "Liga Evrope"
+      ],
+      "start": "2026-12-10T21:00:00+01:00"
+    }
+  ],
+  "fetched_at": "2026-12-10T06:35:15.612809+01:00",
   "notified": {
     "2940a6d0d100": "2026-12-08T18:45:00+01:00",
     "32ec9974436d": "2026-12-08T18:45:00+01:00",
