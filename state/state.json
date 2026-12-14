@@ -2,24 +2,9 @@
   "alerts": {
     "partial": "2026-11-27"
   },
-  "date": "2026-12-13",
-  "events": [
-    {
-      "away": "Roma",
-      "channels": [
-        "Arena sport Premium 1"
-      ],
-      "competition": "Serija A",
-      "home": "Lazio",
-      "id": "804309a04273",
-      "reasons": [
-        "Derbi (Italija)",
-        "Međusobni duel prva 4 (Italija)"
-      ],
-      "start": "2026-12-13T12:30:00+01:00"
-    }
-  ],
-  "fetched_at": "2026-12-13T19:11:06.019564+01:00",
+  "date": "2026-12-14",
+  "events": [],
+  "fetched_at": "2026-12-14T06:39:06.037686+01:00",
   "notified": {
     "804309a04273": "2026-12-13T12:30:00+01:00"
   },
