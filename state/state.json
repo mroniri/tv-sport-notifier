@@ -2,7 +2,7 @@
   "alerts": {
     "partial": "2026-11-27"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "events": [
     {
       "away": "Novi Pazar",
@@ -11,14 +11,14 @@
       ],
       "competition": "Mozzart Bet Superliga",
       "home": "Partizan",
-      "id": "5d4bae07d1c5",
+      "id": "fab1d9c3957e",
       "reasons": [
         "Međusobni meč: Crvena zvezda / Partizan / Vojvodina"
       ],
-      "start": "2026-12-16T16:00:00+01:00"
+      "start": "2026-12-17T16:00:00+01:00"
     }
   ],
-  "fetched_at": "2026-12-16T18:49:35.308115+01:00",
+  "fetched_at": "2026-12-17T00:15:14.308462+01:00",
   "notified": {
     "5d4bae07d1c5": "2026-12-16T16:00:00+01:00"
   },
