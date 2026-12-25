@@ -3,22 +3,8 @@
     "partial": "2026-11-27"
   },
   "date": "2026-12-25",
-  "events": [
-    {
-      "away": "Crvena zvezda",
-      "channels": [
-        "Arena sport 10"
-      ],
-      "competition": "Mozzart Bet Superliga",
-      "home": "Vojvodina",
-      "id": "526848317d9a",
-      "reasons": [
-        "Međusobni meč: Crvena zvezda / Partizan / Vojvodina"
-      ],
-      "start": "2026-12-25T22:00:00+01:00"
-    }
-  ],
-  "fetched_at": "2026-12-25T03:37:39.188002+01:00",
+  "events": [],
+  "fetched_at": "2026-12-25T12:20:01.050314+01:00",
   "notified": {},
   "version": 2
 }
