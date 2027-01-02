@@ -3,8 +3,35 @@
     "partial": "2026-11-27"
   },
   "date": "2027-01-02",
-  "events": [],
-  "fetched_at": "2027-01-02T02:04:41.758693+01:00",
+  "events": [
+    {
+      "away": "Valencia",
+      "channels": [
+        "Arena sport Premium 3"
+      ],
+      "competition": "La Liga",
+      "home": "Levante",
+      "id": "a5878d4fcd18",
+      "reasons": [
+        "Derbi (Španija)"
+      ],
+      "start": "2027-01-02T16:15:00+01:00"
+    },
+    {
+      "away": "Barcelona",
+      "channels": [
+        "Arena sport Premium 1"
+      ],
+      "competition": "La Liga",
+      "home": "Espanyol",
+      "id": "266499898a40",
+      "reasons": [
+        "Derbi (Španija)"
+      ],
+      "start": "2027-01-02T21:00:00+01:00"
+    }
+  ],
+  "fetched_at": "2027-01-02T12:05:39.227727+01:00",
   "notified": {},
   "version": 2
 }
